@@ -3,3 +3,5 @@
 /wsdl2phpoutput
 /vendor/
 /composer.lock
+config.bat
+node_modules
